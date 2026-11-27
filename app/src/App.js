@@ -1,7 +1,7 @@
 import './App.css';
 import PropertyPage from './components/PropertyPage';
 import HomePage from './components/HomePage';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'; //imports react router
+import { HashRouter as Router, Routes, Route } from 'react-router-dom'; //imports react router
 import { useEffect, useState } from 'react';
 
 function App() {
