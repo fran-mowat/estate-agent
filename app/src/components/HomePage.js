@@ -16,7 +16,7 @@ const HomePage = ({properties}) => {
   const toMonth = (monthString) => { //converts months to their numerical equivalent
     const months = {
       January: 1,
-      Feburary: 2,
+      February: 2,
       March: 3,
       April: 4,
       May: 5,
