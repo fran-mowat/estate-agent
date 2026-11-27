@@ -22,12 +22,12 @@ const PropertyPage = ({ properties }) => {
       <div className='title-bar-property'>
         <div className='title-back'>
           <Link to='/'> 
-            <img src='../images/icons/undo.svg' alt='undo icon'></img>
+            <img src={`${process.env.PUBLIC_URL}/images/icons/undo.svg`} alt='undo icon'></img>
             Return to search
           </Link>
         </div>
         <div className='title-image'>
-          <img src='../images/icons/tree.svg' alt='tree icon' />
+          <img src={`${process.env.PUBLIC_URL}/images/icons/tree.svg`} alt='tree icon' />
         </div>
       </div>
       <div className='property-page-content'>
@@ -37,7 +37,7 @@ const PropertyPage = ({ properties }) => {
         <div className='property-page-text'>
           <h2>{property.title}</h2>
           <div className="property-icon-container">
-            <img className="icon" src="../images/icons/pin.svg" alt="pin icon"></img>
+            <img className="icon" src={`${process.env.PUBLIC_URL}/images/icons/pin.svg`} alt="pin icon"></img>
             <span>{property.location}</span>
           </div>
           <p>Type: {property.type}</p>

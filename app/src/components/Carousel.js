@@ -26,12 +26,12 @@ const Carousel = ({property}) => {
             <button className="left-arrow" onClick={previous}>&lt;</button>
             <div className="carousel-wrapper">
                 <div className="carousel-content" style={{ transform: `translateX(-${currentIndex * 100}%)` }}>
-                    <img src={`../images/${property.id}/${property.id}_img1.png`} alt={property.id}></img>
-                    <img src={`../images/${property.id}/${property.id}_img2.png`} alt={property.id}></img>
-                    <img src={`../images/${property.id}/${property.id}_img3.png`} alt={property.id}></img>
-                    <img src={`../images/${property.id}/${property.id}_img4.png`} alt={property.id}></img>
-                    <img src={`../images/${property.id}/${property.id}_img5.png`} alt={property.id}></img>
-                    <img src={`../images/${property.id}/${property.id}_img6.png`} alt={property.id}></img>
+                    <img src={`${process.env.PUBLIC_URL}/images/${property.id}/${property.id}_img1.png`} alt={property.id}></img>
+                    <img src={`${process.env.PUBLIC_URL}/images/${property.id}/${property.id}_img2.png`} alt={property.id}></img>
+                    <img src={`${process.env.PUBLIC_URL}/images/${property.id}/${property.id}_img3.png`} alt={property.id}></img>
+                    <img src={`${process.env.PUBLIC_URL}/images/${property.id}/${property.id}_img4.png`} alt={property.id}></img>
+                    <img src={`${process.env.PUBLIC_URL}/images/${property.id}/${property.id}_img5.png`} alt={property.id}></img>
+                    <img src={`${process.env.PUBLIC_URL}/images/${property.id}/${property.id}_img6.png`} alt={property.id}></img>
                 </div>
             </div>
             <button className="right-arrow" onClick={next}>&gt;</button>

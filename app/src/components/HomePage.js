@@ -113,7 +113,7 @@ const HomePage = ({properties}) => {
     <div>
       <div className='title-bar'>
         <div className='title-image'>
-          <img src='./images/icons/tree.svg' alt='tree icon' />
+          <img src={`${process.env.PUBLIC_URL}/images/icons/tree.svg`} alt='tree icon' />
         </div>
         <div className='title-text'>
           <h1>Elmwood Estates</h1>

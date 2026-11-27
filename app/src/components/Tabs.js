@@ -21,7 +21,7 @@ const Tabs = ({property}) => {
             </ul>
             <div className="tab-content">
                 {activeTab === 'tab1' && <div className="description-tab">{property.description}</div>}
-                {activeTab === 'tab2' && <div className="floorplan-tab"><img src={`../images/${property.id}/${property.id}_floorplan.png`} alt="floorplan" /></div>}
+                {activeTab === 'tab2' && <div className="floorplan-tab"><img src={`${process.env.PUBLIC_URL}/images/${property.id}/${property.id}_floorplan.png`} alt="floorplan" /></div>}
                 {activeTab === 'tab3' && <div className="map-tab"><Map location={property.location} /></div>}
             </div>
         </div>
