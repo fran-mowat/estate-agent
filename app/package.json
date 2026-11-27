@@ -1,5 +1,6 @@
 {
   "name": "app",
+  "homepage": "https://fran-mowat.github.io/estate-agent",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
