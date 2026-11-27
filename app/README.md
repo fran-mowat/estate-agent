@@ -1,5 +1,7 @@
-# Elmwood Estates – Property Search Application
+# Elmwood Estates - Property Search Application
 A property search application built with React and JavaScript, allowing users to browse property listings, apply advanced search filters, view detailed property information and save favourite properties.
+
+![Elmwood Estates webpage interface](./public/images/web-interface.png)
 
 ## Features
 - **Property listings:** Browse a collection of example houses and flats, displaying prices, locations, bedroom counts and property details.
