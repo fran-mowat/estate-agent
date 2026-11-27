@@ -2,8 +2,7 @@ name: Deploy Estate Agent to GitHub Pages
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -47,11 +46,11 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload build output
+      - name: Upload website files
         uses: actions/upload-pages-artifact@v4
         with:
           path: app/build
 
-      - name: Deploy to GitHub Pages
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
