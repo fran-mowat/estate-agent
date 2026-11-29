@@ -4,10 +4,6 @@ A property search application built with React and JavaScript, allowing users to
 ## Live Demo
 [View Elmwood Estates](https://fran-mowat.github.io/estate-agent/)
 
-| Homepage | Property page |
-| :---: | :---: |
-| ![Elmwood Estates homepage](./app/public/images/docs/home-interface.png) | ![Elmwood Estates property page](./app/public/images/docs/property-interface.png) |
-
 ## Features
 - **Property listings:** Browse a collection of example houses and flats, displaying prices, locations, bedroom counts and property details.
 - **Advanced search:** Filter properties by type, postcode, price range, number of bedrooms and date added.
